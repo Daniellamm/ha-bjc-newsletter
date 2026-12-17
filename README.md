@@ -40,3 +40,7 @@ If a fetch fails, the main schedule shows a warning and the sensor loses its ver
 ### Development
 
 The mock-only suite uses Python 3.12+ and the standard library. Run `python3 -B -m unittest discover -s tests -v` in an isolated checkout. The historical scripts at the repository root concern the former PDF pipeline and can call external services. They are outside this suite.
+
+## License
+
+The integration code is available under the [MIT License](LICENSE). Shul calendars, newsletters and other third-party content remain subject to their respective terms.
